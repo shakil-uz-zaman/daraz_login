@@ -1,0 +1,239 @@
+🛍️ DARAZ E-COMMERCE WEBSITE - QUICK START GUIDE
+
+═══════════════════════════════════════════════════════════════════
+
+📋 PROJECT OVERVIEW:
+✅ Beautiful E-commerce Platform
+✅ User Authentication & Sessions
+✅ Remember Me with Cookies
+✅ Shopping Cart System
+✅ Product Management
+✅ Responsive Design
+✅ MySQL Database
+
+═══════════════════════════════════════════════════════════════════
+
+⚙️ INSTALLATION STEPS:
+
+1️⃣ CREATE DATABASE
+   - Open phpMyAdmin
+   - Import database.sql file
+   - This creates tables and sample products
+
+2️⃣ CONFIGURE DATABASE
+   - Open includes/config.php
+   - Update: DB_HOST, DB_USER, DB_PASS, DB_NAME
+   - Save the file
+
+3️⃣ START SERVERS
+   - Start Apache (XAMPP, WAMP, or your web server)
+   - Start MySQL database
+   - Ensure port 80 (HTTP) is available
+
+4️⃣ ACCESS APPLICATION
+   - Navigate to: http://localhost/daraz/
+   - Or: http://127.0.0.1/daraz/ (if in htdocs)
+
+═══════════════════════════════════════════════════════════════════
+
+🔐 CREATE YOUR ACCOUNT:
+
+1. Click "Sign Up" on login page
+2. Fill in:
+   - Full Name (at least 3 characters)
+   - Email (valid format)
+   - Phone Number (10+ digits)
+   - Password (min 6 characters)
+   - Confirm Password
+3. Accept Terms & Conditions
+4. Click "Create Account"
+5. Login with your credentials
+
+═══════════════════════════════════════════════════════════════════
+
+🛒 SHOPPING FEATURES:
+
+📦 BROWSE PRODUCTS:
+   - Home page shows featured products
+   - Click on any product for details
+   - Use search bar to find products
+
+🛍️ ADD TO CART:
+   - Click "Add to Cart" button
+   - Select quantity if viewing details
+   - Must be logged in to add items
+
+💳 VIEW CART:
+   - Click cart icon in header
+   - View all items, prices, and totals
+   - Adjust quantities or remove items
+   - Proceed to checkout (ready for payment)
+
+💾 REMEMBER ME:
+   - Check "Remember me" on login
+   - Cookies saved for 30 days
+   - Auto-recognizes on next visit
+
+═══════════════════════════════════════════════════════════════════
+
+📁 PROJECT FILES:
+
+Core Files:
+  - index.php           → Homepage with products
+  - login.php           → User login page
+  - register.php        → User registration
+  - logout.php          → Exit account
+  - cart.php            → Shopping cart page
+  - product.php         → Product details
+  - search.php          → Search results
+  - database.sql        → Database setup
+
+Backend:
+  - includes/config.php → Database connection
+  - add_to_cart.php     → Add item (AJAX)
+  - remove_from_cart.php → Remove item
+  - update_cart.php     → Update quantity
+  - get_cart_count.php  → Cart count
+
+Frontend:
+  - css/style.css       → All styling
+  - js/main.js          → JavaScript functions
+  - .htaccess           → Apache config
+
+═══════════════════════════════════════════════════════════════════
+
+🎨 DESIGN HIGHLIGHTS:
+
+✨ Beautiful Color Scheme (Orange & White)
+✨ Responsive Grid Layout
+✨ Smooth Animations
+✨ Beautiful Cards & Buttons
+✨ Modern Navigation
+✨ Professional Footer
+✨ Mobile-Friendly Design
+
+═══════════════════════════════════════════════════════════════════
+
+🔒 SECURITY FEATURES:
+
+✅ Password Hashing (PHP PASSWORD_DEFAULT)
+✅ SQL Injection Prevention
+✅ XSS Protection
+✅ Session Timeout (30 minutes)
+✅ Secure Cookies
+✅ Input Validation
+✅ User Authorization Checks
+
+═══════════════════════════════════════════════════════════════════
+
+📊 DATABASE STRUCTURE:
+
+users           → User accounts & profiles
+products        → Product catalog
+cart            → Shopping cart items
+orders          → Order history
+order_items     → Items in each order
+reviews         → Product reviews & ratings
+
+═══════════════════════════════════════════════════════════════════
+
+🧪 TEST FEATURES:
+
+1. Register new account
+2. Login with credentials
+3. Check "Remember Me" option
+4. Browse products on homepage
+5. Click product to view details
+6. Add items to cart
+7. View shopping cart
+8. Adjust quantities
+9. Logout and test remember me
+10. Search products using search bar
+
+═══════════════════════════════════════════════════════════════════
+
+⚠️ TROUBLESHOOTING:
+
+❌ "Connection failed" error:
+   → Check DB_HOST, DB_USER in config.php
+   → Ensure MySQL is running
+   → Verify database name is created
+
+❌ "Page not found":
+   → Check file paths are correct
+   → Ensure all files are in project folder
+   → Verify Apache is serving from correct directory
+
+❌ Add to cart not working:
+   → Must be logged in to add items
+   → Check browser console for errors (F12)
+   → Verify cart.php database is connected
+
+❌ "Remember Me" not working:
+   → Check browser allows cookies
+   → Verify config.php settings
+   → Clear browser cookies and try again
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 CUSTOMIZATION:
+
+Change Colors:
+  Edit :root variables in css/style.css
+
+Add New Products:
+  - Go to phpMyAdmin
+  - Insert into products table
+  - Provide: name, category, price, image
+
+Change Logo/Branding:
+  - Edit .logo text in index.php
+  - Change colors in CSS
+  - Update footer text
+
+═══════════════════════════════════════════════════════════════════
+
+📱 BROWSER SUPPORT:
+
+✅ Chrome 90+
+✅ Firefox 88+
+✅ Safari 14+
+✅ Edge 90+
+✅ Mobile Browsers
+
+═══════════════════════════════════════════════════════════════════
+
+🎯 NEXT STEPS:
+
+1. Complete the setup following Installation Steps
+2. Test all features thoroughly
+3. Customize colors and branding as needed
+4. Add more products to database
+5. Deploy to web hosting (if needed)
+6. Integrate payment gateway (for production)
+7. Add email notifications
+8. Create admin dashboard
+
+═══════════════════════════════════════════════════════════════════
+
+📞 HELP & SUPPORT:
+
+If you encounter issues:
+1. Check README.md for detailed documentation
+2. Review browser console (F12 → Console tab)
+3. Check server error logs
+4. Verify all database tables exist
+5. Test database connection in config.php
+
+═══════════════════════════════════════════════════════════════════
+
+🎉 ENJOY YOUR E-COMMERCE WEBSITE!
+
+Thank you for using Daraz. For questions or improvements,
+refer to the documentation files included in the project.
+
+Happy Shopping! 🛍️
+
+═══════════════════════════════════════════════════════════════════
+Version: 1.0.0 | 2026 | PHP 7.4+ | MySQL 5.7+
+═══════════════════════════════════════════════════════════════════
